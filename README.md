@@ -29,6 +29,7 @@ I build systems that bridge **applied ML**, **reliable backends**, and **native 
 
 - **B.Tech CSE (Honors: Quantum Computing)** — SRM IST (`9.50 CGPA`)
 - **Winner** — *Apple Swift Student Challenge 2026* (`The Last Spark`)
+- **Primary Language** — **Python** (ML, NLP, APIs & Distributed Systems)
 - **Published** — *Green Task* carbon-aware scheduling (IJSAT, 2025)
 
 </td>
@@ -111,13 +112,17 @@ I build systems that bridge **applied ML**, **reliable backends**, and **native 
 | **2025** | **Research Intern · DRDO, CVRDE** *(Jun – Jul)* | Built CAPP modules optimizing CNC toolpaths with quintic Bézier curves |
 | **2025** | **Publication · IJSAT** | *Green Task: Carbon-Aware Scheduling Algorithm for Edge-Fog Computing* |
 
-**Certifications:** `SnowPro Associate: Platform` *(Snowflake)* · `Computer Vision & Image Processing` *(IBM)* · `Machine Learning` *(Internshala)*
+**Certifications:** `SnowPro Associate: Platform` *(Snowflake)* · `Machine Learning` *(Internshala)*
 
 <img src="assets/divider.svg" width="100%" alt=""/>
 
 ## Stack & Tools
 
 <div align="center">
+
+<img src="https://img.shields.io/badge/Primary_Language-Python-F59E0B?style=for-the-badge&logo=python&logoColor=0D1117&labelColor=131B26" alt="Primary Language: Python"/>
+
+<br/><br/>
 
 <img src="https://skillicons.dev/icons?i=py,swift,ts,c,cpp,pytorch,sklearn,react,vite,tailwind,fastapi,flask,postgres,mysql,sqlite,git,githubactions,vscode&theme=dark&perline=9" alt="Tech Stack Icons"/>
 
