@@ -27,7 +27,7 @@
 
 I build systems that bridge **applied ML**, **reliable backends**, and **native Apple craft** — turning research ideas into fast, usable products.
 
-- **B.Tech CSE (Honors: Quantum Computing)** — SRM IST (`9.50 CGPA`)
+- **B.Tech CSE (Honors: Quantum Computing)** — SRM IST (`9.54 CGPA`)
 - **Winner** — *Apple Swift Student Challenge 2026* (`The Last Spark`)
 - **Primary Language** — **Python** (ML, NLP, APIs & Distributed Systems)
 - **Published** — *Green Task* carbon-aware scheduling (IJSAT, 2025)
