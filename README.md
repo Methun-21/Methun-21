@@ -2,7 +2,7 @@
 
 <div align="center">
 
-<img src="assets/hero-v2.svg" width="100%" alt="Methunraj A — Apple Swift Student Challenge 2026 Winner · ML & Systems Engineer · iOS Developer"/>
+<img src="assets/hero-v3.svg" width="100%" alt="Methunraj A — Apple Swift Student Challenge 2026 Winner · ML & Systems Engineer · iOS Developer"/>
 
 <br/><br/>
 
