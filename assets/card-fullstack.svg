@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 145" width="560" height="145" role="img" aria-label="Web &amp; AI Builds">
+  <defs>
+    <linearGradient id="bg-fs" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0E141D"/>
+      <stop offset="100%" stop-color="#090D14"/>
+    </linearGradient>
+    <radialGradient id="gl-fs" cx="88%" cy="28%" r="58%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="br-fs" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#BAE6FD" stop-opacity="0.35"/>
+    </linearGradient>
+    <clipPath id="cl-fs">
+      <rect x="1" y="1" width="558" height="143" rx="12"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#cl-fs)">
+    <rect width="560" height="145" fill="url(#bg-fs)"/>
+    <rect width="560" height="145" fill="url(#gl-fs)"/>
+    <g opacity="0.28"><rect x="438" y="54" width="102" height="68" rx="6" fill="none" stroke="#38BDF8" stroke-width="2"/><line x1="438" y1="72" x2="540" y2="72" stroke="#38BDF8" stroke-width="1.5"/><circle cx="450" cy="63" r="2.5" fill="#F59E0B"/><circle cx="460" cy="63" r="2.5" fill="#14B8A6"/><circle cx="470" cy="63" r="2.5" fill="#38BDF8"/></g>
+    <rect x="0" y="0" width="5" height="145" fill="#38BDF8"/>
+
+    <text x="26" y="34" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="700" fill="#38BDF8" letter-spacing="1.2">06 · FULL-STACK &amp; AGENTS</text>
+
+    <rect x="380" y="18" width="156" height="24" rx="12" fill="#131B26" stroke="#38BDF8" stroke-opacity="0.5" stroke-width="1"/>
+    <text x="458" y="34" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" font-weight="600" fill="#BAE6FD">REACT · FLASK · FASTAPI</text>
+
+    <text x="26" y="84" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="29" font-weight="800" fill="#F8FAFC" letter-spacing="-0.5">Web &amp; AI Builds</text>
+    <text x="26" y="114" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="13.5" fill="#94A3B8">Lost &amp; Found · Enterprise SQL Agent · Task Flow</text>
+  </g>
+  <rect x="1" y="1" width="558" height="143" rx="12" fill="none" stroke="url(#br-fs)" stroke-width="1.2"/>
+</svg>
