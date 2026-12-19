@@ -2,20 +2,20 @@
 
 <div align="center">
 
-<img src="assets/hero.svg" width="100%" alt="Methunraj A — Apple Swift Student Challenge 2026 Winner · ML & Systems Engineer · iOS Developer"/>
+<img src="assets/hero-v2.svg" width="100%" alt="Methunraj A — Apple Swift Student Challenge 2026 Winner · ML & Systems Engineer · iOS Developer"/>
 
 <br/><br/>
 
 <a href="https://portfolio-methun-21s-projects.vercel.app"><img src="https://img.shields.io/badge/Portfolio-Visit_Site-F59E0B?style=for-the-badge&logo=vercel&logoColor=0D1117&labelColor=131B26" alt="Portfolio"/></a>&nbsp;
 <a href="https://www.linkedin.com/in/methunraj-a-6a5aa932a/"><img src="https://img.shields.io/badge/LinkedIn-Connect-14B8A6?style=for-the-badge&logo=linkedin&logoColor=0D1117&labelColor=131B26" alt="LinkedIn"/></a>&nbsp;
 <a href="mailto:methunraja7393@gmail.com"><img src="https://img.shields.io/badge/Email-Say_Hello-F8FAFC?style=for-the-badge&logo=gmail&logoColor=F59E0B&labelColor=131B26" alt="Email"/></a>&nbsp;
-<a href="#activity--skyline"><img src="https://img.shields.io/badge/Activity-3D_Skyline-2DD4BF?style=for-the-badge&logo=github&logoColor=0D1117&labelColor=131B26" alt="3D Skyline"/></a>
+<a href="#github-activity"><img src="https://img.shields.io/badge/Activity-Stats-2DD4BF?style=for-the-badge&logo=github&logoColor=0D1117&labelColor=131B26" alt="GitHub Activity"/></a>
 
 </div>
 
 <br/>
 
-<img src="assets/divider.svg" width="100%" alt=""/>
+<img src="assets/divider-v2.svg" width="100%" alt=""/>
 
 ## Snapshot
 
@@ -46,14 +46,14 @@ I build systems that bridge **applied ML**, **reliable backends**, and **native 
 </tr>
 </table>
 
-<img src="assets/divider.svg" width="100%" alt=""/>
+<img src="assets/divider-v2.svg" width="100%" alt=""/>
 
 ## Signature Works
 
 <table>
 <tr>
 <td width="50%" valign="top">
-  <a href="https://github.com/Methun-21/The_Last_spark"><img src="assets/card-spark.svg" width="100%" alt="The Last Spark"/></a>
+  <a href="https://github.com/Methun-21/The_Last_spark"><img src="assets/card-spark-v2.svg" width="100%" alt="The Last Spark"/></a>
   <br/>
   Pure **SwiftUI** arcade dodge game with decoupled MVVM game loop, Story &amp; Endless modes, Core Haptics, and spatial audio.
   <br/><br/>
@@ -101,7 +101,7 @@ I build systems that bridge **applied ML**, **reliable backends**, and **native 
 </tr>
 </table>
 
-<img src="assets/divider.svg" width="100%" alt=""/>
+<img src="assets/divider-v2.svg" width="100%" alt=""/>
 
 ## Experience, Research & Credentials
 
@@ -114,7 +114,7 @@ I build systems that bridge **applied ML**, **reliable backends**, and **native 
 
 **Certifications:** `SnowPro Associate: Platform` *(Snowflake)* · `Machine Learning` *(Internshala)*
 
-<img src="assets/divider.svg" width="100%" alt=""/>
+<img src="assets/divider-v2.svg" width="100%" alt=""/>
 
 ## Stack & Tools
 
@@ -140,17 +140,11 @@ I build systems that bridge **applied ML**, **reliable backends**, and **native 
 
 </div>
 
-<img src="assets/divider.svg" width="100%" alt=""/>
+<img src="assets/divider-v2.svg" width="100%" alt=""/>
 
-## Activity & Skyline
+## GitHub Activity
 
 <div align="center">
-
-<a href="https://ssr-contributions-svg.vercel.app/">
-  <img src="https://ssr-contributions-svg.vercel.app/_/Methun-21?chart=3dbar&format=svg&weeks=52&gap=0.6&scale=2&light=12&gradient=true&animation=wave&dark=true&colors=161B22,0F766E,14B8A6,F59E0B,FDE68A" width="100%" alt="3D Contribution Skyline in Obsidian, Teal & Amber"/>
-</a>
-
-<br/>
 
 <a href="https://github.com/Methun-21"><img src="https://ghchart.rshah.org/14B8A6/Methun-21" width="100%" alt="Contribution Calendar"/></a>
 
