@@ -2,7 +2,7 @@
 
 <div align="center">
 
-<img src="assets/hero-v3.svg" width="100%" alt="Methunraj A — Apple Swift Student Challenge 2026 Winner · ML & Systems Engineer · iOS Developer"/>
+<img src="assets/hero-v4.svg" width="100%" alt="Methunraj A — Apple Swift Student Challenge 2026 Winner · ML & Systems Engineer · iOS Developer"/>
 
 <br/><br/>
 
@@ -159,6 +159,6 @@ I build systems that bridge **applied ML**, **reliable backends**, and **native 
 
 <br/><br/>
 
-<img src="assets/footer.svg" width="100%" alt="Crafted with curiosity — let's build something that lasts."/>
+<img src="assets/footer-v2.svg" width="100%" alt="Crafted with curiosity — let's build something that lasts."/>
 
 </div>
